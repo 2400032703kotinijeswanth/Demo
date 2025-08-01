@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .Login
+        {
+            background-color: rgb(33, 159, 117);
+            position: relative;
+            align-items: center;
+            text-align: center;
+        }
+    </style>
+    
+</head>
+<body style="background-color: rgb(7, 46, 60);">
+    <div class="Login">
+        <form>
+    
+    Name: <input type="text" name="Username"/><br><br>
+    Password:<input type="password" name="password"/><br><br>
+    Email:<input type="email" name="email"/><br><br>
+    Age:<br><input type="number" name="age" min="1" max="100"/><br><br>
+    Gender:<br><input type="radio"name="gender"value="male"/>male
+    <input type="radio"name="gender" value="female"/>female <br><br>
+    Checkbox:<input type="checkbox" name="hobbies" value="Sports"/>Sports
+    <input type="checkbox" name="hobbies" value="Online games"/>Online games
+    <input type="checkbox" name="hobbies" value="Watching movies"/>Watching movies<br><br>
+    Branch:<h2>Enter your branch</h2>
+    <select>
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+        <option value="AIDS">AIDS</option>
+    </select><br><br>
+    Address:<br>
+    <textarea name="Address" rows="4" cols="40"></textarea><br><br>
+    Resume:<input type="file" name="resume"/><br><br>
+    Satisfaction level(0 to 10):<input type="range" name="Satisfaction level" min="0" max="10"/><br><br>
+    <br><input type="submit" placeholder="Submit" value="submit"/>
+    <input type="reset" placeholder="reset" value="reset"/>
+    </form>
+    </div>
+
+    
+</body>
+</html>

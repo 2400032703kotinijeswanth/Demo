@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Cravings Bakery</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff8f0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #d2691e;
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        section h2 {
+            font-size: 2em;
+            color: #d2691e;
+            margin-bottom: 10px;
+        }
+
+        section h3 {
+            font-size: 1.2em;
+            margin-bottom: 15px;
+            color: #444;
+        }
+
+        img {
+            display: block;
+            margin: 15px auto;
+            border-radius: 8px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background: #fafafa;
+        }
+
+        table th, table td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th {
+            background: #d2691e;
+            color: white;
+        }
+
+        footer {
+            background: #d2691e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            nav a {
+                display: block;
+                margin: 8px 0;
+            }
+            table th, table td {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Sweet Cravings Bakery</h1>
+        <h3>The best place for baked goods, sweets & more!</h3>
+        <nav>
+            <a href="#baked-items">Baked Items</a>
+            <a href="#sweet-items">Sweets</a>
+            <a href="#soft-drinks">Drinks</a>
+            <a href="#cold-items">Frozen</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Baked Items -->
+        <section id="baked-items">
+            <h2>The Freshly Baked Items</h2>
+            <h3>You can’t buy happiness… But you can buy bread, and that’s kind of the same thing!</h3>
+            <img src="https://thumbs.dreamstime.com/z/selection-baked-goods-sale-frency-bakery-french-patisserie-96107598.jpg" alt="Baked Items">
+            
+            <table>
+                <tr>
+                    <th>Category</th>
+                    <th>Items</th>
+                </tr>
+                <tr>
+                    <td>Bread & Loaves</td>
+                    <td>White Bread, Whole Wheat Bread, Multigrain Bread, Sourdough Bread, Baguette, Brioche</td>
+                </tr>
+                <tr>
+                    <td>Pastries & Croissants</td>
+                    <td>Butter Croissant, Chocolate Croissant, Danish Pastry, Puff Pastry, Cinnamon Roll</td>
+                </tr>
+                <tr>
+                    <td>Cakes & Slices</td>
+                    <td>Chocolate Cake, Red Velvet Cake, Cheesecake, Fruit Cake, Sponge Cake</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Sweet Items -->
+        <section id="sweet-items">
+            <h2>Sweets Available</h2>
+            <h3>Diet starts tomorrow… But today, we dessert first!</h3>
+            <img src="https://tse4.mm.bing.net/th/id/OIP.5SYu92PUNpggdEyMzv9THwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sweet Items">
+
+            <table>
+                <tr>
+                    <th>Type</th>
+                    <th>Examples</th>
+                </tr>
+                <tr>
+                    <td>Milk-Based Sweets</td>
+                    <td>Rasgulla, Rasmalai, Kalakand</td>
+                </tr>
+                <tr>
+                    <td>Fried Sweets</td>
+                    <td>Gulab Jamun, Jalebi</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Drinks -->
+        <section id="soft-drinks">
+            <h2>Mocktails & Soft Drinks</h2>
+            <img src="https://th.bing.com/th/id/OIP.Pba99oHAhkxntAUeLeSbBQAAAA?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Drinks">
+
+            <table>
+                <tr>
+                    <th>Mocktails</th>
+                    <th>Soft Drinks</th>
+                </tr>
+                <tr>
+                    <td>Virgin Mojito</td>
+                    <td>Coca-Cola</td>
+                </tr>
+                <tr>
+                    <td>Blue Lagoon</td>
+                    <td>Pepsi</td>
+                </tr>
+                <tr>
+                    <td>Fruit Punch</td>
+                    <td>Sprite</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Frozen Items -->
+        <section id="cold-items">
+            <h2>Frozen Items</h2>
+            <img src="https://tse3.mm.bing.net/th/id/OIP.PFuohLPEV-hyZwERVjX5cwHaE6?pid=ImgDet&w=474&h=314&rs=1&o=7&rm=3" alt="Frozen Items">
+            
+            <table>
+                <tr>
+                    <th>Desserts</th>
+                    <th>Savories</th>
+                </tr>
+                <tr>
+                    <td>Ice Cream, Frozen Yogurt</td>
+                    <td>Frozen Pizza, Garlic Bread</td>
+                </tr>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p><b>Contact Us:</b> Sweet Cravings Bakery, Main Street, City Center</p>
+        <p>Email: info@sweetcravings.com | Phone: +91 9876543210</p>
+        <p>&copy; 2025 Sweet Cravings Bakery. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
